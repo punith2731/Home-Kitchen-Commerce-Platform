@@ -1,0 +1,99 @@
+mama's kitchen/
+│
+├── README.md                          # Main project documentation
+├── PROJECT_SUMMARY.md                 # Project completion summary
+├── SETUP.md                           # Quick start guide
+├── API.md                             # Complete API documentation
+├── .gitignore                         # Git ignore rules
+│
+├── server/                            # Backend (Node.js + Express + MongoDB)
+│   ├── models/                        # Mongoose schemas
+│   │   ├── User.js                    # User authentication & profile
+│   │   ├── Restaurant.js              # Restaurant information
+│   │   ├── FoodItem.js                # Menu items
+│   │   ├── Order.js                   # Order management
+│   │   ├── Cart.js                    # Shopping cart
+│   │   ├── Address.js                 # Delivery addresses
+│   │   └── Coupon.js                  # Discount coupons
+│   │
+│   ├── controllers/                   # Business logic
+│   │   ├── authController.js          # Login, signup, profile
+│   │   ├── restaurantController.js    # Restaurant CRUD
+│   │   ├── foodController.js          # Food item management
+│   │   ├── cartController.js          # Shopping cart operations
+│   │   ├── orderController.js         # Order processing
+│   │   └── addressController.js       # Address management
+│   │
+│   ├── routes/                        # API endpoints
+│   │   ├── authRoutes.js              # Authentication routes
+│   │   ├── restaurantRoutes.js        # Restaurant routes
+│   │   ├── foodRoutes.js              # Food item routes
+│   │   ├── cartRoutes.js              # Cart routes
+│   │   ├── orderRoutes.js             # Order routes
+│   │   └── addressRoutes.js           # Address routes
+│   │
+│   ├── middleware/
+│   │   └── authMiddleware.js          # JWT verification, role-based access
+│   │
+│   ├── utils/                         # Helper functions
+│   │   ├── cloudinary.js              # Image storage
+│   │   ├── razorpay.js                # Payment processing
+│   │   ├── validators.js              # Input validation
+│   │   ├── responseHelper.js          # Response formatting
+│   │   ├── errorHandler.js            # Error handling
+│   │   └── seedDatabase.js            # Sample data generation
+│   │
+│   ├── config/
+│   │   └── db.js                      # MongoDB connection
+│   │
+│   ├── server.js                      # Express app entry point
+│   ├── package.json                   # Dependencies & scripts
+│   ├── .env.example                   # Environment variables template
+│   └── .gitignore
+│
+├── client/                            # Frontend (React + Tailwind CSS)
+│   ├── src/
+│   │   ├── pages/                     # Page components
+│   │   │   ├── Landing.js             # Home page with search
+│   │   │   ├── RestaurantMenu.js      # Restaurant listing
+│   │   │   ├── Menu.js                # Food menu display
+│   │   │   ├── Cart.js                # Shopping cart
+│   │   │   ├── Checkout.js            # Order placement
+│   │   │   ├── Auth.js                # Login/Signup
+│   │   │   └── Profile.js             # User profile & order history
+│   │   │
+│   │   ├── components/                # Reusable components
+│   │   │   ├── Header.js              # Navigation bar
+│   │   │   └── Footer.js              # Footer section
+│   │   │
+│   │   ├── context/                   # State management (Context API)
+│   │   │   ├── AuthContext.js         # Authentication state
+│   │   │   ├── CartContext.js         # Shopping cart state
+│   │   │   └── LocationContext.js     # Location management
+│   │   │
+│   │   ├── hooks/                     # Custom hooks
+│   │   │   ├── useAuth.js             # Auth context hook
+│   │   │   └── useCart.js             # Cart context hook
+│   │   │
+│   │   ├── utils/
+│   │   │   └── api.js                 # Centralized API calls
+│   │   │
+│   │   ├── App.js                     # Main component with routing
+│   │   ├── index.js                   # React entry point
+│   │   ├── index.css                  # Global styles
+│   │   └── App.css                    # App styles
+│   │
+│   ├── public/
+│   │   └── index.html                 # HTML template
+│   │
+│   ├── package.json                   # Dependencies & scripts
+│   ├── tailwind.config.js             # Tailwind configuration
+│   ├── postcss.config.js              # PostCSS configuration
+│   ├── .env.example                   # Environment variables template
+│   └── .gitignore
+│
+└── Documentation Files
+    ├── README.md                      # Complete setup & features
+    ├── SETUP.md                       # Quick start guide
+    ├── API.md                         # API documentation
+    └── PROJECT_SUMMARY.md             # Project overview
